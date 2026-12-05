@@ -4,7 +4,7 @@
 **Role:** Product Craftsperson  
 **Start date:** 2026-11-12
 
-## Part 1 — Product Manager COE: DxC Engagement (2 weeks)
+## Part 1 — Product Manager COE (2 weeks)
 
 | Day | Topic | File |
 | --- | --- | --- |
@@ -19,7 +19,7 @@
 | 9 | Agile Delivery Planning, Backlog and Working with an XP Team | [day-09](part-1/day-09-delivery-planning-backlog-xp.md) |
 | 10 | Capstone: Run a Full Product Cycle End to End | [day-10](part-1/day-10-capstone-full-product-cycle.md) |
 
-## Part 2 — DxC Engagement: Week 3 Top-up (3 days)
+## Part 2 — Client Engagement: Week 3 Top-up (3 days)
 
 | Day | Topic | File |
 | --- | --- | --- |
@@ -27,4 +27,4 @@
 | 2 | AI Evaluation Frameworks Beyond Accuracy Thresholds | [day-02](part-2/day-02-ai-evaluation-frameworks.md) |
 | 3 | GitHub for Product Work: the AI-Assisted Way | [day-03](part-2/day-03-github-ai-assisted.md) |
 
-> Client-related work: this repo is public, so these files use past products or fictional scenarios and contain no client data.
+> This repo is public, so client, employer and product names are left out. Examples use past products described generically, or fictional scenarios, and all figures are illustrative.
