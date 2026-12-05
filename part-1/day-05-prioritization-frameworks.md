@@ -1,6 +1,6 @@
 # Part 1 · Day 5 — Prioritization Frameworks Done Rigorously
 
-**Date completed:** 2026-11-20 · **Time spent:** ~4 hours
+**Date completed:** 2026-11-20 · **Time spent:** ~5 hours
 
 ## Success criteria
 
@@ -109,7 +109,7 @@
 3. **B is a quick win** at half a person-month, so it fits alongside A.
 4. **E is a "not now,"** not a "no." Its score is low because of effort and confidence, not because the need isn't real.
 
-**What would change this decision:** if engineers estimate C at 1 person-month instead of 2, its RICE score doubles to 200, and RICE and MoSCoW would agree.
+**What would change this decision:** even if engineers estimate C at 1 person-month instead of 2, its RICE score only doubles to 200, which still ranks 3rd behind A (384) and B (320). So RICE alone would never put C first. That's why the dependency and the Kano "basic" reasoning, not the score, decide its place.
 
 ### Exercise 2: From estimate to effort score
 
@@ -197,6 +197,7 @@ What was new for me is that a framework is only useful if I can explain *why* it
   - Re-calculated every RICE score.
   - Labelled the feature list, numbers and key-result targets as practice estimates, not real data.
   - Marked WSJF as wider reading, since it isn't in the provided articles.
+- **What I changed in Claude's output:** I accepted most of the scoring and tables as drafted. After review, I corrected a wrong claim that RICE and MoSCoW would agree if C's effort halved.
 
 ## Open questions
 
@@ -206,4 +207,4 @@ What was new for me is that a framework is only useful if I can explain *why* it
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Corrected the "what would change this decision" note. At 1 person-month, C scores 200 and still ranks 3rd, so RICE and MoSCoW would not agree (pointed out in review).

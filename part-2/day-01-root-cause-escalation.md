@@ -104,7 +104,7 @@
 
 ### Exercise 1: 5 Whys on a recurring quality problem
 
-**The problem (from my past product):** during the KPI expansion for **CFO Insights AI** at Occams Advisory, the QuickBooks-integrated financial intelligence platform, calculation errors in new KPIs kept being found only in the final financial-math QA pass, after the features were built.
+**The problem (from my past product):** during a KPI expansion for a QuickBooks-integrated financial analytics product I worked on at my previous company, calculation errors in new KPIs kept being found only in the final financial-math QA pass, after the features were built.
 
 **Problem statement:** *calculation errors in new KPIs are found at the end of the release, not while each KPI is built.*
 
@@ -162,29 +162,29 @@ flowchart TD
 
 ### Exercise 4: One-page escalation
 
-**Scenario (the planner's sample, fictional):** a change to a payer's web portal broke our data scraper the day before an important client demo.
+**Scenario (based on the planner's sample, fictional and made generic):** a change to a data provider's web portal broke our data scraper the day before an important client demo.
 
-> **ESCALATION: Payer portal change broke the data scraper; client demo tomorrow at 11:00**
+> **ESCALATION: Provider portal change broke the data scraper; client demo tomorrow at 11:00**
 > **To:** client product owner and Incubyte delivery lead (joint) · **From:** product craftsperson, pod · **Decision needed by:** today, 18:00
 >
 > **Facts**
-> - At 09:40 today, the scheduled import from one payer portal failed. The portal changed its page layout overnight, so the scraper can no longer find the claim-status fields.
+> - At 09:40 today, the scheduled import from one provider portal failed. The portal changed its page layout overnight, so the scraper can no longer find the status fields.
 > - The last successful import was yesterday at 22:00. All data up to then is complete and verified.
-> - Other payer imports are unaffected. A fix is in progress. The engineers estimate 6–10 hours, with medium confidence, because the new layout isn't fully understood yet.
+> - Other provider imports are unaffected. A fix is in progress. The engineers estimate 6–10 hours, with medium confidence, because the new layout isn't fully understood yet.
 >
 > **Impact**
-> - **Client:** tomorrow's demo planned to show today's live claim statuses for this payer. Without a fix, that part of the demo can't show live data.
-> - **Business:** the demo supports the decision to expand to more payers. A failed live demo would cost more trust than a planned adjustment.
-> - **Wider risk:** portal layout changes can recur with any payer, without notice.
+> - **Client:** tomorrow's demo planned to show today's live statuses for this provider. Without a fix, that part of the demo can't show live data.
+> - **Business:** the demo supports the decision to add more data providers. A failed live demo would cost more trust than a planned adjustment.
+> - **Wider risk:** portal layout changes can recur with any provider, without notice.
 >
 > **Options**
 >
 > | Option | Pros | Cons |
 > | --- | --- | --- |
 > | A. Fix overnight and demo live data | Shows everything as planned | 6–10 hour estimate. A rushed change risks failing during the demo itself. |
-> | **B. Demo with yesterday's verified data, clearly labelled, while fixing in parallel** | Safe, honest, and still shows the full workflow | Data is about 12 hours old for one payer |
+> | **B. Demo with yesterday's verified data, clearly labelled, while fixing in parallel** | Safe, honest, and still shows the full workflow | Data is about 12 hours old for one provider |
 > | C. Postpone the demo | No risk in the demo | Delays the expansion decision. Signals instability. |
-> | D. Remove this payer from the demo | Simple | Hides a known issue, which goes against our "be transparent" principle |
+> | D. Remove this provider from the demo | Simple | Hides a known issue, which goes against our "be transparent" principle |
 >
 > **Recommendation: option B.** Demo with yesterday's verified data, labelled "as of yesterday 22:00," and say openly that a portal change is being fixed. If the fix passes its tests by 09:00, switch to live data. Afterwards, we'll run a blameless postmortem and propose a detection step for portal changes.
 >
@@ -198,8 +198,8 @@ flowchart TD
 
 | Section | Content |
 | --- | --- |
-| **Trigger** | A user-visible data degradation (one payer's data stale for about 12 hours), meeting the agreed postmortem criteria |
-| **Impact** | One payer's claim statuses not updated for about 12 hours. The demo used labelled data from the previous day. |
+| **Trigger** | A user-visible data degradation (one provider's data stale for about 12 hours), meeting the agreed postmortem criteria |
+| **Impact** | One provider's data not updated for about 12 hours. The demo used labelled data from the previous day. |
 | **Timeline** | 22:00 last successful import → 09:40 failure detected → 10:15 escalated → 18:00 option B agreed → fix deployed |
 | **Root cause** | The scraper depended on the portal's page layout, with no check that would detect a layout change before a scheduled import |
 | **Contributing factors** | No alert on "zero records imported." The import is detected only when it fails. |
@@ -209,7 +209,7 @@ flowchart TD
 
 ## Reflection
 
-I'm still in the early stages of my current role, learning a healthcare reconciliation product, and I caught myself doing exactly what this day warns against. In a walkthrough, when a sample of records didn't reconcile, my first note was "the matching is missing these records." That was a symptom written as if it were the cause. The product's PM pointed out that in reconciliation, most mismatches trace back to how the source data arrives (formats, missing identifiers, timing) rather than to the matching itself, and that the first question should always be "what does the evidence say about the inputs?" Looking back, the evidence that would have shown the difference was simple: comparing the unmatched records' source fields against the records that did match. From now on, when I report a problem, I'll separate four things: the symptom I saw, the evidence I have, my suspected cause, and what's still unknown. I'll treat a cause as confirmed only once the evidence supports it, just like the 5 Whys rule.
+I'm still in the early stages of my current client role, and I caught myself doing exactly what this day warns against. In a walkthrough, when some records came out wrong, my first note was "the AI is getting these wrong." That was a symptom written as if it were the cause. The product's PM pointed out that in a data pipeline, most bad outputs trace back to how the source data arrives (formats, missing fields, timing) rather than to the AI step itself, and that the first question should always be "what does the evidence say about the inputs?" Looking back, the evidence that would have shown the difference was simple: comparing the failing records' source fields with the records that came out right. From now on, when I report a problem, I'll separate four things: the symptom I saw, the evidence I have, my suspected cause, and what's still unknown. I'll treat a cause as confirmed only once the evidence supports it, just like the 5 Whys rule.
 
 ## AI use
 
@@ -221,10 +221,11 @@ I'm still in the early stages of my current role, learning a healthcare reconcil
   - **generating the fishbone diagram image in Exercise 2** (made with Python)
   - checking that every success criterion has evidence
 - **What I checked and corrected:**
-  - The evidence in Exercises 1 and 3 describes the CFO Insights AI KPI expansion as I recall it. Claude helped structure it, and I reviewed it for accuracy.
+  - The evidence in Exercises 1 and 3 describes that KPI expansion as I recall it. Claude helped structure it, and I reviewed it for accuracy.
   - Checked the 5 Whys and fishbone methods against Atlassian and the Lean Enterprise Institute, the postmortem practices against Google's SRE book, and the escalation guidance against the CIO article.
   - The escalation scenario is the planner's fictional sample. No client data is used anywhere in this file.
   - The reflection is based on my early experience in my current role, kept generic with no client details. Claude drafted the wording from my notes.
+- **What I changed in Claude's output:** I reviewed the evidence lines against my own memory of the project. After review, I removed employer, product and client details and made the scenario generic.
 
 ## Open questions
 
@@ -234,4 +235,4 @@ I'm still in the early stages of my current role, learning a healthcare reconcil
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Removed my previous employer and product names, and all details of my current client and its product, since this repo is public. Made the escalation scenario generic.

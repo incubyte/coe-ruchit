@@ -1,6 +1,6 @@
 # Part 1 · Day 10 — Capstone: Run a Full Product Cycle End to End
 
-**Date completed:** 2026-11-28 · **Time spent:** ~6 hours
+**Date completed:** 2026-11-28 · **Time spent:** ~8 hours
 
 ## Success criteria
 
@@ -31,7 +31,7 @@
 
 ## The capstone
 
-**Problem I know:** reviewing AI-drafted R&D tax credit studies. This is the domain of **TaxVantage AI**, a multi-agent platform I built at Occams Advisory. It turns payroll, ledger, Jira and GitHub data into audit-ready R&D credit studies, which licensed tax professionals then review.
+**Problem I know:** reviewing AI-drafted R&D tax credit studies. At my previous company, I built a multi-agent platform in this domain. It turns payroll, ledger, Jira and GitHub data into audit-ready R&D credit studies, which licensed tax professionals then review. The company and product aren't named here, since this repo is public.
 
 *Per the planner, this isn't a narration of what we did. It's a fresh run through the full cycle, applying this COE's methods to a problem in that domain. All signals, metrics and estimates below are illustrative.*
 
@@ -189,7 +189,7 @@ Feature: Evidence-linked project narratives
       Examples:
         | claim                                    | evidence               |
         | The team tested three retry algorithms   | Jira ticket PAY-142    |
-        | A new reconciliation module was built    | GitHub pull request 87 |
+        | A new rules engine was built             | GitHub pull request 87 |
 
   Rule: Unsupported claims are never hidden
 
@@ -266,9 +266,9 @@ Feature: Evidence-linked project narratives
 
 **What changed in how I work.** After more than eight years of taking products from 0 to 1, I came into this COE confident about delivery. What I hadn't done consistently was make my reasoning explicit and testable. These two weeks gave me a vocabulary and a discipline for that: outcomes instead of outputs, opportunities instead of feature requests, guardrails next to every North Star, and acceptance criteria that turn objections into rules.
 
-**What was genuinely new.** Three ideas changed how I think. Fowler's argument that high internal quality is *cheaper*, not more expensive. XP's point that agile without technical practices quietly decays. And ATDD's idea that acceptance tests are the contract between people and the system, which matters even more now that AI writes so much code. My KPI work on CFO Insights AI, where calculation errors were caught in a final QA pass, now reads to me as a case for test-first examples and thin slices.
+**What was genuinely new.** Three ideas changed how I think. Fowler's argument that high internal quality is *cheaper*, not more expensive. XP's point that agile without technical practices quietly decays. And ATDD's idea that acceptance tests are the contract between people and the system, which matters even more now that AI writes so much code. My KPI work on a previous financial analytics product, where calculation errors were caught in a final QA pass, now reads to me as a case for test-first examples and thin slices.
 
-**How the capstone tested it.** Running TaxVantage AI's review problem through the full cycle showed me where the frameworks earn their keep. RICE ranked "bulk approve" first, and the guardrails and ethical assumptions caught why that would be a mistake. The data-privacy dependency, not velocity, decided what goes into the second Sprint.
+**How the capstone tested it.** Running the tax-study review problem through the full cycle showed me where the frameworks earn their keep. RICE ranked "bulk approve" first, and the guardrails and ethical assumptions caught why that would be a mistake. The data-privacy dependency, not velocity, decided what goes into the second Sprint.
 
 **Where I still want to grow:**
 
@@ -291,8 +291,9 @@ Feature: Evidence-linked project narratives
 - **What I checked and corrected:**
   - Checked the North Star is a growth metric (GoPractice), and that the RICE scales and the "going out of order is fine if explained" rule match Intercom.
   - Checked the Gherkin against Cucumber's rules (Rule, Scenario Outline, observable Then steps, a short Background), and the Sprint Goal and sizing against the Scrum Guide and teachingagile.
-  - The problem domain and product facts come from my own work on TaxVantage AI. All signals, metrics and estimates are illustrative, and no client or firm data is used.
+  - The problem domain comes from my own previous work in this area. All signals, metrics and estimates are illustrative, and no client or firm data is used.
   - The reflection is mine, drafted with Claude from my notes and corrected to reflect my own view.
+- **What I changed in Claude's output:** I accepted most of the cycle as drafted, after the checks above. After review, I removed the employer and product names.
 
 ## Open questions
 
@@ -302,4 +303,4 @@ Feature: Evidence-linked project narratives
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Removed my previous employer and product names, since this repo is public.

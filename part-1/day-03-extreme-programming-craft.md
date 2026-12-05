@@ -208,4 +208,4 @@ What's genuinely new for me is that agile isn't only a set of events. Without te
 
 ## Changes after review
 
-- 2026-11-18: Updated the AI use section to state that the Mermaid diagram was generated with Claude, after a question from my CoE leader.
+- 2026-11-17: Updated the AI use section to state that the Mermaid diagram was generated with Claude, after a question from my CoE leader.

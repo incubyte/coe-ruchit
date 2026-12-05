@@ -127,7 +127,7 @@
 
 ## Exercises
 
-*Practice scenario: a backlog modelled on **CFO Insights AI**, the QuickBooks-integrated KPI dashboard I worked on at Occams Advisory. It continues the scenario from Days 4–8. The backlog, points and velocity are illustrative. In a real team, Developers estimate.*
+*Practice scenario: a backlog modelled on a QuickBooks-integrated financial analytics product I worked on previously (not named, since this repo is public). It continues the scenario from Days 4–8. The backlog, points and velocity are illustrative. In a real team, Developers estimate.*
 
 ### Exercise 1: A product backlog for a Product Goal
 
@@ -211,8 +211,8 @@ It's a single objective that explains *why* the Sprint matters. It leaves the te
 | | Value | How I got it |
 | --- | --- | --- |
 | Velocity (last 4 Sprints) | 18, 22, 16, 20 → **average 19**, range 16–22 | Completed, "done" points only |
-| Capacity for Sprint 1 | One of five developers is away for 3 of 10 days → about 15% less | Available time, looking forward |
-| **Planned load for Sprint 1** | **About 16 points** | Velocity adjusted for capacity |
+| Capacity for Sprint 1 | One of five developers is away for 3 of 10 days → 3 of 50 developer-days, about 6% less | Available time, looking forward |
+| **Planned load for Sprint 1** | **About 18 points** (19 × 0.94) | Velocity adjusted for capacity |
 | Bugs | Not pointed. Some capacity is reserved. | teachingagile mistake #4 |
 
 **3. Sprint 1 plan (13 points + spike):** calculation checks (8), explainer (3), freshness timestamp (2), plus the time-boxed spike.
@@ -225,9 +225,9 @@ It's a single objective that explains *why* the Sprint matters. It leaves the te
 | Explainer | High | Needs correct numbers | Low | 3 | Sprint 1: completes the Sprint Goal |
 | Freshness | Medium | None | Low | 2 | Sprint 1: cheap, and supports trust |
 | Spike | Learning | Informs the AI summary items | Feasibility risk | 2 days | Sprint 1: answers the feasibility question early, while data matures |
-| Top 3 changes | High | None | Low | 5 | Sprint 2: start of the briefing workflow |
+| Top 3 changes | High | **Depends on** the calculation checks, and shows only KPIs with four clean weeks of checks (the Day 6 rule) | Low | 5 | Built in Sprint 2 behind a feature flag. Switched on at the end of Sprint 3, when the first KPIs reach four clean weeks. |
 
-**Why only 13 of 16 points:** the calculation checks carry the most uncertainty, and the spike also takes time. Leaving about 3 points of slack protects the Sprint Goal. Filling to 16 would put it at risk.
+**Why only 13 of about 18 points:** the spike takes about 2 developer-days that aren't pointed, the calculation checks carry the most uncertainty, and some capacity is reserved for bugs (teachingagile mistake #4). Leaving about 5 points of slack protects the Sprint Goal. Filling to 18 would put it at risk.
 
 ```mermaid
 flowchart LR
@@ -236,23 +236,25 @@ flowchart LR
     S["Spike: LLM accuracy"] --> H
     W --> H["AI summary,<br/>revenue KPIs (8)"]
     I["AI label and<br/>fail-safe (3)"] --> H
-    D["Top 3 changes (5)"] --> H
+    W -->|"KPIs become eligible"| D["Top 3 changes (5)"]
+    D --> H
 ```
 
 ### Exercise 5: Release plan, forecast and transparency
 
-**What I did:** planned three releases, forecast them with a velocity range, and chose a way to keep stakeholders informed.
+**What I did:** planned four releases, forecast them with a velocity range, and chose a way to keep stakeholders informed.
 
 | Release | Contents | Sprint | Rollout (Atlassian) | Exit check |
 | --- | --- | --- | --- | --- |
 | **1. Trusted numbers** | Calculation checks, explainer, freshness | End of Sprint 1 | **Phased:** one pilot finance team, then everyone | Zero calculation errors over 2 weeks with the pilot |
-| **2. Briefing workflow** | Top 3 changes, Excel export, saved and shared views | End of Sprint 2 | Everyone | Weekly briefings shared trending up (the Day 7 North Star) |
-| **3. AI summary** | Label and fail-safe, AI summary for revenue KPIs | End of Sprint 4 | **Phased** with feature flags, finance lead signs off first | Day 6 acceptance criteria: every number matches |
+| **2. Briefing workflow** | Excel export, saved and shared views. Top 3 changes built but switched off. | End of Sprint 2 | Everyone | Exports and shared views used weekly |
+| **3. Top 3 changes on** | Top 3 changes switched on for KPIs with four clean weeks. Other KPIs show "not enough reliable data yet." | End of Sprint 3 | **Phased** with a feature flag | Weekly briefings shared trending up (the Day 7 North Star) |
+| **4. AI summary** | Label and fail-safe, AI summary for revenue KPIs | End of Sprint 4 | **Phased** with feature flags, finance lead signs off first | Day 6 acceptance criteria: every number matches |
 
 **Forecast:**
 
 - 48 points ÷ velocity of 16–22 gives **2.2 to 3 Sprints**, if only effort mattered.
-- But the AI summary can't start until the checks have had **four clean weeks**, the end of Sprint 3 at the earliest. So Release 3 lands in **Sprint 4 at the earliest, whatever the velocity.**
+- But the AI summary can't start until the checks have had **four clean weeks**, the end of Sprint 3 at the earliest. The same rule holds Top 3 changes until the end of Sprint 3. So Release 3 lands at the end of Sprint 3, and Release 4 in **Sprint 4 at the earliest, whatever the velocity.**
 - In this plan, **the dependency sets the date, not the team's speed.** Saying that openly to stakeholders is more honest than "3 Sprints."
 
 **Transparency technique: a release burn-up chart,** updated at every Sprint Review, together with the visible Product Backlog.
@@ -276,7 +278,7 @@ The chart shows scope, the planned path and the forecast range together. Stakeho
 
 ## Reflection
 
-What was new for me is how clearly velocity and capacity differ. Velocity tells us how much we typically finish, and capacity tells us how much time we actually have, so a good plan uses both and treats velocity as a forecast, never a target. At Occams Advisory, when we shipped 7 new KPIs for CFO Insights AI, they went through one large financial-math QA pass at the end. Slicing them into one-KPI increments with a clear Definition of Done would have surfaced the calculation errors much earlier. Exercise 5 also showed me that a forecast based only on velocity can be misleading: here a data dependency, not speed, set the release date, and a burn-up chart makes that visible to stakeholders. In my current role leading delivery pods, I'll present forecasts as ranges, keep my own size guesses out of estimation sessions, and sequence work by dependency and risk as well as value.
+What was new for me is how clearly velocity and capacity differ. Velocity tells us how much we typically finish, and capacity tells us how much time we actually have, so a good plan uses both and treats velocity as a forecast, never a target. At my previous company, when we shipped 7 new KPIs for our financial analytics product, they went through one large financial-math QA pass at the end. Slicing them into one-KPI increments with a clear Definition of Done would have surfaced the calculation errors much earlier. Exercise 5 also showed me that a forecast based only on velocity can be misleading: here a data dependency, not speed, set the release date, and a burn-up chart makes that visible to stakeholders. In my current role leading delivery pods, I'll present forecasts as ranges, keep my own size guesses out of estimation sessions, and sequence work by dependency and risk as well as value.
 
 ## AI use
 
@@ -290,8 +292,9 @@ What was new for me is how clearly velocity and capacity differ. Velocity tells 
 - **What I checked and corrected:**
   - Checked refinement practices against Scrum Alliance and Atlassian, story-point rules against teachingagile, velocity and capacity against monday.com, and the Definition of Done against Agile Alliance.
   - Re-checked the velocity average, capacity adjustment and forecast range.
-  - The scenario is modelled on CFO Insights AI. The 7-KPI release and final QA pass in the reflection are from my own experience. The backlog, points and velocity are illustrative.
+  - The scenario is modelled on a financial analytics product I worked on previously. The 7-KPI release and final QA pass in the reflection are from my own experience. The backlog, points and velocity are illustrative.
   - Kept details of my current client engagement out of this public repo.
+- **What I changed in Claude's output:** after review, I corrected Claude's capacity calculation (it said 15%, but it's about 6%, so the load is 18 points, not 16). I also fixed a dependency that contradicted Day 6, and removed employer and product names.
 
 ## Open questions
 
@@ -301,4 +304,6 @@ What was new for me is how clearly velocity and capacity differ. Velocity tells 
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Corrected the capacity arithmetic. 3 days out of 50 developer-days is about 6% less, not 15%, so the planned load is about 18 points. Updated the slack reasoning.
+- 2026-11-30: Fixed an inconsistency with Day 6. Top 3 changes now depends on the calculation checks and the four-clean-weeks rule. It is built in Sprint 2 but switched on at the end of Sprint 3, and the release plan now has four releases.
+- 2026-11-30: Removed my previous employer and product names.

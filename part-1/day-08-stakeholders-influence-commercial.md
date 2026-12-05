@@ -254,7 +254,7 @@ flowchart TD
 
 ## Reflection
 
-At Occams Advisory, while planning the KPI expansion for CFO Insights AI, I proposed shipping the seven new financial KPIs in small batches, each checked against expected values before release. Leadership preferred to launch all seven together as one announcement, and I accepted that after a single discussion. The result was one large financial-math QA pass at the end, which caught several calculation errors late: exactly the risk I'd been worried about. Looking back, I deferred too quickly. I raised the concern, but I didn't bring data, didn't preview my case 1:1 with the decision-makers, and didn't offer a compromise, such as announcing all seven together while building and verifying them in batches behind the scenes. Owning the persuasion would have meant a short written case with options, what we'd give up and a checkpoint. If I'd still been overruled, I'd have asked for one condition: expected values agreed for every KPI before building. That experience is why I introduced the financial-math QA process there, and why I now write the case down instead of arguing it once in a meeting.
+At my previous company, while planning a KPI expansion for a financial analytics product I worked on, I proposed shipping the seven new financial KPIs in small batches, each checked against expected values before release. Leadership preferred to launch all seven together as one announcement, and I accepted that after a single discussion. The result was one large financial-math QA pass at the end, which caught several calculation errors late: exactly the risk I'd been worried about. Looking back, I deferred too quickly. I raised the concern, but I didn't bring data, didn't preview my case 1:1 with the decision-makers, and didn't offer a compromise, such as announcing all seven together while building and verifying them in batches behind the scenes. Owning the persuasion would have meant a short written case with options, what we'd give up and a checkpoint. If I'd still been overruled, I'd have asked for one condition: expected values agreed for every KPI before building. That experience is why I introduced the financial-math QA process there, and why I now write the case down instead of arguing it once in a meeting.
 
 ## AI use
 
@@ -270,7 +270,8 @@ At Occams Advisory, while planning the KPI expansion for CFO Insights AI, I prop
   - Re-checked every unit-economics figure.
   - Labelled pricing models beyond the article, GTM, pilot-to-contract and "disagree and commit"-style thinking as wider reading.
   - Labelled the scenario and all numbers as illustrative.
-  - The reflection is based on my own experience at Occams Advisory. Claude drafted the wording from my resume, and I corrected it to match what actually happened.
+  - The reflection is based on my own experience at my previous company. Claude drafted the wording from my resume, and I corrected it to match what actually happened.
+- **What I changed in Claude's output:** I confirmed and corrected the details of the reflection so it matches what happened. After review, I removed the employer and product names.
 
 ## Open questions
 
@@ -280,4 +281,4 @@ At Occams Advisory, while planning the KPI expansion for CFO Insights AI, I prop
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Removed my previous employer and product names, since this repo is public.

@@ -1,6 +1,6 @@
 # Part 1 · Day 6 — Specs User Stories Acceptance Criteria & Turning Objections into Criteria
 
-**Date completed:** 2026-11-23 · **Time spent:** ~7 hours
+**Date completed:** 2026-11-24 · **Time spent:** ~8 hours (including about 5.5 hours of ATDD course video)
 
 ## Success criteria
 
@@ -56,18 +56,19 @@
 
 *Source: Acceptance Testing: BDD From Stories to Executable Specifications (cd.training)*
 
-I completed all five sections: Stories, Examples and Specifications (13/13), Effective Tests (9/9), Acceptance Testing as a Programming Language for AI (4/4), Test Infrastructure (8/8), and Test Strategy & Adoption (3/3), including the four review quizzes.
+I completed all five sections: Stories, Examples and Specifications (13/13), Effective Tests (9/9), Acceptance Testing as a Programming Language for AI (4/4), Test Infrastructure (8/8), and Test Strategy & Adoption (3/3), including the review quizzes.
 
 ![ATDD course progress: all five sections completed](assets/day-06-atdd-course-progress.png)
 
-My key takeaways:
+My takeaways, section by section:
 
-- **Testing done well drives development,** not just catches bugs, and it has to be automated to deliver that.
-- **Most functional tests fail because they're too tightly linked to the system.** Acceptance testing breaks that link.
-- **Good acceptance tests are concise, accurate, readable and durable.** You get all four by writing them in the **language of the problem domain**, not the language of the system being built.
-- **The course runs from stories to examples to executable specifications,** using event storming and story mapping to understand the problem first.
-- **Acceptance tests can act as the "programming language" for AI coding:** humans write the specification, and AI implements against it. This matches the "Tests as data" idea from Day 3.
-- **On the infrastructure side,** a testing DSL and the Four Layer Model separate *what* is tested from *how* the system is driven, so tests survive UI and technical changes.
+| Section | What I took away | What it means for me as a product craftsperson |
+| --- | --- | --- |
+| **1. Stories, examples and specifications** | Testing done well drives development, and it has to be automated. Good acceptance tests are concise, accurate, readable and durable, which comes from writing them in the language of the problem domain, not the system. Event storming and story mapping help understand and organize the problem before writing examples. | I should bring examples written in the user's language, never screens or field names, and use story mapping to slice them |
+| **2. Effective tests** | Write the acceptance test first. Find the stories, then concrete examples for each, and think through behaviour before any code ("thinking, not coding"). | My refinement sessions should end with agreed examples, not just a story title |
+| **3. Acceptance testing as a programming language for AI** | When AI writes code, the acceptance tests become the specification it works against. A clear, executable spec is what keeps AI output on target. | Writing sharp acceptance criteria is now one of the highest-leverage things I do, matching the "Tests as data" idea from Day 3 |
+| **4. Test infrastructure** | A testing DSL and the Four Layer Model (test cases → DSL → protocol drivers → system under test) separate *what* is tested from *how* the system is driven, so tests survive UI changes. Tests need isolation, stubs for external systems and control of time, and intermittent tests are defects to fix, not noise to ignore. | I don't build this, but I understand why a flaky test matters and why engineers ask for time to fix test infrastructure |
+| **5. Test strategy and adoption** | Acceptance tests cover the system's behaviour from the user's point of view. They sit alongside fast unit tests rather than trying to test everything. | When planning, I treat acceptance tests as part of "done," not an extra |
 
 ## Exercises
 
@@ -235,7 +236,8 @@ What was new for me is Cagan's point that most "requirements" are really constra
   - Checked the Gherkin against the Cucumber reference: keywords, Rule and Scenario Outline structure, observable Then steps, 3–5 steps per scenario and a short Background.
   - Checked the PRD's framing (constraints, not requirements, and unmet vs unrealized needs) against Cagan's article.
   - Labelled the dashboard scenario and all names and numbers as practice, not a live project.
-  - The ATDD takeaways are based on the course and its two introductory lessons. The screenshot is my own progress.
+  - The ATDD takeaways now cover all five sections of the course. The screenshot is my own progress.
+- **What I changed in Claude's output:** I accepted most of the PRD, backlog item and Gherkin as drafted. After review, I replaced the first ATDD notes, which only reflected the two introductory lessons, with a section-by-section table covering all five sections. Claude drafted the table from the course's module list after I completed the course, and I accepted it after checking it matched what the course covered.
 
 ## Open questions
 
@@ -245,4 +247,5 @@ What was new for me is Cagan's point that most "requirements" are really constra
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Rewrote the ATDD takeaways section by section across all five course sections, replacing the earlier notes based on the two introductory lessons.
+- 2026-11-30: Uploaded the course-progress screenshot to the assets folder so the image link works.

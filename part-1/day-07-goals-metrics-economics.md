@@ -1,6 +1,6 @@
 # Part 1 · Day 7 — Goal Setting Metrics Strategy & Product Economics
 
-**Date completed:** 2026-11-27 · **Time spent:** ~5 hours
+**Date completed:** 2026-11-28 · **Time spent:** ~5 hours
 
 ## Success criteria
 
@@ -255,6 +255,7 @@ What was new for me is how clearly the EBM guide separates outputs, outcomes and
   - Checked the Amplitude benchmark figures against the article.
   - Labelled CAC, churn and renewal rate, NRR and the term "guardrail metric" as wider reading.
   - Labelled the scenario and all targets as illustrative.
+- **What I changed in Claude's output:** I accepted the drafts largely as written, after checking them against the sources listed above. I made no substantive edits to the content.
 
 ## Open questions
 

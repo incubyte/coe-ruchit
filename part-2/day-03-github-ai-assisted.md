@@ -179,7 +179,7 @@ flowchart LR
 
 ## Reflection
 
-AI saved me the most time on the blank page and on structure. Claude Code produced a README, four well-formed Issues, a clean pull request and an accurate summary far faster than I could by hand. But the first README needed seven corrections: five invented targets, an unrequested "reason why" AI feature, an invented goal, an audience that contradicted my own metric, an unsupported "takes hours" claim, behaviour and commitments I'd never decided, and a duplicated sentence. The Issue drafts had vague Givens, a When that wasn't an event, scope written as acceptance criteria, and untestable terms like "clean week." What changed the quality was the instruction I gave: once I told Claude to include only what I'd given it, it started flagging its own guesses and asking before acting. That turned my role from catching errors into making product decisions, like rejecting an adoption metric as a guardrail. My rule now is that AI drafts and asks, and I decide and verify against the source of truth (the PRD, the diff or the data) before anything is created or merged. On the DxC engagement, I'll use AI summaries to keep up with the pod's pull requests, while checking every claim that matters against the actual change.
+AI saved me the most time on the blank page and on structure. Claude Code produced a README, four well-formed Issues, a clean pull request and an accurate summary far faster than I could by hand. But the first README needed seven corrections: five invented targets, an unrequested "reason why" AI feature, an invented goal, an audience that contradicted my own metric, an unsupported "takes hours" claim, behaviour and commitments I'd never decided, and a duplicated sentence. The Issue drafts had vague Givens, a When that wasn't an event, scope written as acceptance criteria, and untestable terms like "clean week." What changed the quality was the instruction I gave: once I told Claude to include only what I'd given it, it started flagging its own guesses and asking before acting. That turned my role from catching errors into making product decisions, like rejecting an adoption metric as a guardrail. My rule now is that AI drafts and asks, and I decide and verify against the source of truth (the PRD, the diff or the data) before anything is created or merged. On my current client engagement, I'll use AI summaries to keep up with the pod's pull requests, while checking every claim that matters against the actual change.
 
 ## AI use
 
@@ -196,10 +196,10 @@ AI saved me the most time on the blank page and on structure. Claude Code produc
 
 ## Open questions
 
-1. Does the DxC pod expect product craftspeople to create Issues directly in the client's repos, or in a separate product board?
+1. Does my client pod expect product craftspeople to create Issues directly in the client's repos, or in a separate product board?
 2. Are there branch protection rules or required reviewers I should know before opening documentation PRs?
 3. Is Claude Code approved for use on the client's repositories, or only on internal and practice repos?
 
 ## Changes after review
 
-- None yet.
+- 2026-11-30: Removed my client's name, since this repo is public.
